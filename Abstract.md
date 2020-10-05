@@ -1,6 +1,3 @@
-Welcome to the CDC-CBIT wiki!
-
-# Abstract
 In the contemporary world, Digitalization has become essential for any institution to stay competitive, achieve high productivity, and accomplish their goals. The project “CDC - CBIT” is the digital solution for CBIT that helps in managing all career-development activities (especially placements).
 
 The project aims to study and provide an automated solution for all the tedious and manual tasks being carried out at CDC. Most of these tasks/works are redundant, resulting in wastage of time and human efforts. Important ones include data-collection, verification, and validation, etc. Also, there is a great need for a common communication platform so that students, faculty, management, and all other concerned persons can be up to date with all the placement related information.
